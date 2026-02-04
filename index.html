@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SDN 53 MAKARAENG MAROS</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: rgba(0,0,0,0.65);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 35px;
+      height: 35px;
+    }
+
+    .menu a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+    }
+
+    /* HEADER */
+    header {
+      background: url('1.jpeg') center/cover no-repeat;
+      height: 320px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    header h1 {
+      background: rgba(0,0,0,0.5);
+      padding: 20px 30px;
+      border-radius: 10px;
+    }
+
+    /* SECTION */
+    section {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      display: none;
+      line-height: 1.6;
+    }
+
+    section img {
+      width: 320px;
+      display: block;
+      margin: 15px auto;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #ddd;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="logo sd.jpeg" alt="Logo SDN 478 Barowa">
+      <strong>SDN 53 MAKARAENG MAROS</strong>
+    </div>
+
+    <div class="menu">
+      <a onclick="showSection('beranda')">Beranda</a>
+      <a onclick="showSection('profil')">Profil</a>
+      <a onclick="showSection('kelas')">Kelas</a>
+      <a onclick="showSection('kegiatan')">Kegiatan</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1>SDN 53 MAKARAENG MAROS</h1>
+  </header>
+
+  <!-- BERANDA -->
+  <section id="beranda">
+    <h2>Beranda</h2>
+    <p>
+      Selamat datang di website resmi SDN 53 MAKARAENG MAROS.
+      Website ini menyajikan informasi mengenai profil sekolah,
+      kelas, serta berbagai kegiatan yang dilaksanakan oleh
+      SDN 53 MAKARAENG MAROS.
+    </p>
+  </section>
+
+  <!-- PROFIL -->
+  <section id="profil">
+    <h2>Profil Sekolah</h2>
+    <img src="2.jpeg" alt="Profil SDN 53 MAKARAENG MAROS">
+
+    <p>
+      UPTD SDN 53 MAKARAENG merupakan salah satu sekolah jenjang SD berstatus Negeri yang berada di wilayah Kec. Mandai, Kab. Maros, Sulawesi Selatan. UPTD SDN 53 MAKARAENG didirikan pada tanggal 1 Januari 1970 dengan Nomor SK Pendirian yang berada dalam naungan Kementerian Pendidikan dan Kebudayaan. Dalam kegiatan pembelajaran, sekolah yang memiliki 284 siswa ini dibimbing oleh guru-guru yang profesional di bidangnya. Kepala Sekolah UPTD SDN 53 MAKARAENG saat ini adalah Murni. Operator yang bertanggung jawab adalah Syahril.
+UPTD SDN 53 MAKARAENG merupakan salah satu sekolah jenjang SD di wilayah Kab. Maros yang menawarkan pendidikan berkualitas dengan terakreditasi B dan sertifikasi ISO 9001:2008. Dengan adanya keberadaan UPTD SDN 53 MAKARAENG, diharapkan dapat memberikan kontribusi dalam mencerdaskan anak bangsa di wilayah Kec. Mandai, Kab. Maros.
+    </p>
+
+    </p>
+  </section>
+
+  <!-- KELAS -->
+  <section id="kelas">
+    <h2>Kelas</h2>
+    <img src="3.png" alt="Ruang SDN 53 MAKARAENG ">
+
+    <p>
+      Sekolah ini telah terakreditasi B dengan Nomor SK Akreditasi 160/SK/BAP-SM/XI/2017 pada tanggal 23 November 2017. Selain itu, UPTD SDN 53 MAKARAENG juga telah tersertifikasi ISO 9001:2008..
+
+    </p>
+  </section>
+
+  <!-- KEGIATAN -->
+  <section id="kegiatan">
+    <h2>Kegiatan Sekolah</h2>
+    <img src="4.png" alt="Kegiatan SDN 478 Barowa">
+
+    <p>
+      Alhamdulillah, berkat kerja sama guru-guru hebat SDN 53 MAKARAENG ,
+      sekolah berhasil meraih <strong>Juara 2</strong> dari 5 juara
+      terpilih dengan jumlah peserta 123 orang pada kegiatan
+      <strong>Pekan Bukti Karya Komunitas Belajar BBGP
+      Sulawesi Selatan</strong>, mewakili Komunitas Sisola
+     SDN 53 MAKARAENG.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 UPTD SDN 53 MAKARAENG 
+
+    </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function showSection(id) {
+      let sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.style.display = "none");
+      document.getElementById(id).style.display = "block";
+    }
+
+    // tampilkan beranda saat pertama dibuka
+    showSection("beranda");
+  </script>
+
+</body>
+</html>
